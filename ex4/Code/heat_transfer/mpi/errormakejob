@@ -1,0 +1,46 @@
+mpi_skeleton.c: In function 'main':
+mpi_skeleton.c:19:29: warning: unused variable 'tval' [-Wunused-variable]
+     double ttotal=0,tcomp=0,tval=0,total_time,comp_time,val_time;
+                             ^
+mpi_skeleton.c:18:36: warning: unused variable 'ttff' [-Wunused-variable]
+     struct timeval tts,ttf,tcs,tcf,ttff;   //Timers: total-> tts,ttf, computation -> tcs,tcf
+                                    ^
+mpi_skeleton.c:16:12: warning: variable 'omega' set but not used [-Wunused-but-set-variable]
+     double omega;    //relaxation factor - useless for Jacobi
+            ^
+mpi_skeleton.c:14:28: warning: unused variable 'converged' [-Wunused-variable]
+     int global_converged=0,converged=0; //flags for convergence, global and per process
+                            ^
+mpi_skeleton.c:14:9: warning: unused variable 'global_converged' [-Wunused-variable]
+     int global_converged=0,converged=0; //flags for convergence, global and per process
+         ^
+mpi_skeleton.c:424:9: warning: 'val_time' may be used uninitialized in this function [-Wmaybe-uninitialized]
+         printf("Jacobi X %d Y %d Px %d Py %d Iter %d ComputationTime %lf TotalTime %lf ValidationTime %lf midpoint %lf\n",global[0],global[1],grid[0],grid[1],t,comp_time,total_time,val_time,U[global[0]/2][global[1]/2]);
+         ^
+mpi_skeleton.c:406:6: warning: 'scattercounts' may be used uninitialized in this function [-Wmaybe-uninitialized]
+      MPI_Gatherv(
+      ^
+mpi_skeleton.c:406:6: warning: 'scatteroffset' may be used uninitialized in this function [-Wmaybe-uninitialized]
+mpi_skeleton.c:138:5: warning: 'U' may be used uninitialized in this function [-Wmaybe-uninitialized]
+     MPI_Scatterv(*U, scattercounts,
+     ^
+mpi_skeleton.c: In function 'main':
+mpi_skeleton.c:19:29: warning: unused variable 'tval' [-Wunused-variable]
+     double ttotal=0,tcomp=0,tval=0,total_time,comp_time,val_time;
+                             ^
+mpi_skeleton.c:18:36: warning: unused variable 'ttff' [-Wunused-variable]
+     struct timeval tts,ttf,tcs,tcf,ttff;   //Timers: total-> tts,ttf, computation -> tcs,tcf
+                                    ^
+mpi_skeleton.c:16:12: warning: variable 'omega' set but not used [-Wunused-but-set-variable]
+     double omega;    //relaxation factor - useless for Jacobi
+            ^
+mpi_skeleton.c:424:9: warning: 'val_time' may be used uninitialized in this function [-Wmaybe-uninitialized]
+         printf("Jacobi X %d Y %d Px %d Py %d Iter %d ComputationTime %lf TotalTime %lf ValidationTime %lf midpoint %lf\n",global[0],global[1],grid[0],grid[1],t,comp_time,total_time,val_time,U[global[0]/2][global[1]/2]);
+         ^
+mpi_skeleton.c:406:6: warning: 'scattercounts' may be used uninitialized in this function [-Wmaybe-uninitialized]
+      MPI_Gatherv(
+      ^
+mpi_skeleton.c:406:6: warning: 'scatteroffset' may be used uninitialized in this function [-Wmaybe-uninitialized]
+mpi_skeleton.c:138:5: warning: 'U' may be used uninitialized in this function [-Wmaybe-uninitialized]
+     MPI_Scatterv(*U, scattercounts,
+     ^

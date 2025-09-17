@@ -1,0 +1,42 @@
+size: 2048, procs: 1
+Jacobi X 2048 Y 2048 Px 1 Py 1 Iter 256 ComputationTime 8.412804 TotalTime 8.412937 ValidationTime 0.000000 midpoint 0.000000
+size: 2048, procs: 2
+Jacobi X 2048 Y 2048 Px 2 Py 1 Iter 256 ComputationTime 4.214921 TotalTime 4.319290 ValidationTime 0.000000 midpoint 0.000000
+size: 2048, procs: 4
+Jacobi X 2048 Y 2048 Px 2 Py 2 Iter 256 ComputationTime 2.109038 TotalTime 2.434661 ValidationTime 0.000000 midpoint 0.000000
+size: 2048, procs: 8
+Jacobi X 2048 Y 2048 Px 4 Py 2 Iter 256 ComputationTime 1.058128 TotalTime 1.466558 ValidationTime 0.000000 midpoint 0.000000
+size: 2048, procs: 16
+Jacobi X 2048 Y 2048 Px 4 Py 4 Iter 256 ComputationTime 0.781403 TotalTime 1.141450 ValidationTime 0.000000 midpoint 0.000000
+size: 2048, procs: 32
+Jacobi X 2048 Y 2048 Px 8 Py 4 Iter 256 ComputationTime 0.265317 TotalTime 0.704606 ValidationTime 0.000000 midpoint 0.000000
+size: 2048, procs: 64
+Jacobi X 2048 Y 2048 Px 8 Py 8 Iter 256 ComputationTime 0.055469 TotalTime 0.443843 ValidationTime 0.000000 midpoint 0.000000
+size: 4096, procs: 1
+Jacobi X 4096 Y 4096 Px 1 Py 1 Iter 256 ComputationTime 33.599495 TotalTime 33.599672 ValidationTime 0.000000 midpoint 0.000000
+size: 4096, procs: 2
+Jacobi X 4096 Y 4096 Px 2 Py 1 Iter 256 ComputationTime 16.821472 TotalTime 16.969943 ValidationTime 0.000000 midpoint 0.000000
+size: 4096, procs: 4
+Jacobi X 4096 Y 4096 Px 2 Py 2 Iter 256 ComputationTime 8.433767 TotalTime 9.258854 ValidationTime 0.000000 midpoint 0.000000
+size: 4096, procs: 8
+Jacobi X 4096 Y 4096 Px 4 Py 2 Iter 256 ComputationTime 4.304826 TotalTime 5.376320 ValidationTime 0.000000 midpoint 0.000000
+size: 4096, procs: 16
+Jacobi X 4096 Y 4096 Px 4 Py 4 Iter 256 ComputationTime 3.703262 TotalTime 4.789285 ValidationTime 0.000000 midpoint 0.000000
+size: 4096, procs: 32
+Jacobi X 4096 Y 4096 Px 8 Py 4 Iter 256 ComputationTime 3.619429 TotalTime 4.811571 ValidationTime 0.000000 midpoint 0.000000
+size: 4096, procs: 64
+Jacobi X 4096 Y 4096 Px 8 Py 8 Iter 256 ComputationTime 3.287392 TotalTime 4.458258 ValidationTime 0.000000 midpoint 0.000000
+size: 6144, procs: 1
+Jacobi X 6144 Y 6144 Px 1 Py 1 Iter 256 ComputationTime 75.776680 TotalTime 75.776878 ValidationTime 0.000000 midpoint 0.000000
+size: 6144, procs: 2
+Jacobi X 6144 Y 6144 Px 2 Py 1 Iter 256 ComputationTime 37.941969 TotalTime 38.106634 ValidationTime 0.000000 midpoint 0.000000
+size: 6144, procs: 4
+Jacobi X 6144 Y 6144 Px 2 Py 2 Iter 256 ComputationTime 18.985302 TotalTime 20.609146 ValidationTime 0.000000 midpoint 0.000000
+size: 6144, procs: 8
+Jacobi X 6144 Y 6144 Px 4 Py 2 Iter 256 ComputationTime 9.704004 TotalTime 11.831158 ValidationTime 0.000000 midpoint 0.000000
+size: 6144, procs: 16
+Jacobi X 6144 Y 6144 Px 4 Py 4 Iter 256 ComputationTime 8.398596 TotalTime 10.705654 ValidationTime 0.000000 midpoint 0.000000
+size: 6144, procs: 32
+Jacobi X 6144 Y 6144 Px 8 Py 4 Iter 256 ComputationTime 8.360600 TotalTime 10.837141 ValidationTime 0.000000 midpoint 0.000000
+size: 6144, procs: 64
+Jacobi X 6144 Y 6144 Px 8 Py 8 Iter 256 ComputationTime 8.357872 TotalTime 10.763989 ValidationTime 0.000000 midpoint 0.000000

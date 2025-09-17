@@ -1,0 +1,25 @@
+ACTIVE JOBS--------------------
+JOBNAME            USERNAME      STATE  PROC   REMAINING            STARTTIME
+
+585874               itasou    Running    96 98:20:47:52  Mon Jan 27 10:19:15
+
+     1 Active Job       96 of 1200 Processors Active (8.00%)
+                         1 of   28 Nodes Active      (3.57%)
+
+IDLE JOBS----------------------
+JOBNAME            USERNAME      STATE  PROC     WCLIMIT            QUEUETIME
+
+
+0 Idle Jobs
+
+BLOCKED JOBS----------------
+JOBNAME            USERNAME      STATE  PROC     WCLIMIT            QUEUETIME
+
+568221             parlab07  BatchHold     2    00:10:00  Sun Oct 20 19:12:34
+585565             parlab02  BatchHold    40    00:10:00  Sat Jan 18 18:05:16
+585590               itasou  BatchHold    96 99:23:59:59  Sun Jan 19 22:14:48
+585778             parlab26  BatchHold     1    00:05:00  Fri Jan 24 13:16:38
+585821             parlab01  BatchHold    64    00:30:00  Sat Jan 25 15:45:39
+585870                kmere  BatchHold    96 99:23:59:59  Sun Jan 26 14:09:55
+
+Total Jobs: 7   Active Jobs: 1   Idle Jobs: 0   Blocked Jobs: 6

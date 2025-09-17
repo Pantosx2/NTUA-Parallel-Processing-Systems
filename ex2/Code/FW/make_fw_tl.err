@@ -1,0 +1,29 @@
+fw_tl.c: In function 'main':
+fw_tl.c:49:21: error: work-sharing region may not be closely nested inside of work-sharing, critical, ordered, master or explicit task region
+             #pragma omp for nowait schedule(dynamic)
+                     ^
+fw_tl.c:53:21: error: work-sharing region may not be closely nested inside of work-sharing, critical, ordered, master or explicit task region
+             #pragma omp for nowait schedule(dynamic)
+                     ^
+fw_tl.c:57:21: error: work-sharing region may not be closely nested inside of work-sharing, critical, ordered, master or explicit task region
+             #pragma omp for nowait schedule(dynamic)
+                     ^
+fw_tl.c:61:21: error: work-sharing region may not be closely nested inside of work-sharing, critical, ordered, master or explicit task region
+             #pragma omp for nowait schedule(dynamic)
+                     ^
+fw_tl.c:66:21: error: barrier region may not be closely nested inside of work-sharing, critical, ordered, master or explicit task region
+             #pragma omp barrier
+                     ^
+fw_tl.c:69:21: error: work-sharing region may not be closely nested inside of work-sharing, critical, ordered, master or explicit task region
+             #pragma omp for private(j) nowait schedule(dynamic)
+                     ^
+fw_tl.c:74:21: error: work-sharing region may not be closely nested inside of work-sharing, critical, ordered, master or explicit task region
+             #pragma omp for private(j) nowait schedule(dynamic)
+                     ^
+fw_tl.c:79:21: error: work-sharing region may not be closely nested inside of work-sharing, critical, ordered, master or explicit task region
+             #pragma omp for private(j) nowait schedule(dynamic)
+                     ^
+fw_tl.c:84:21: error: work-sharing region may not be closely nested inside of work-sharing, critical, ordered, master or explicit task region
+             #pragma omp for private(j) nowait schedule(dynamic)
+                     ^
+make: *** [fw_tl] Error 1

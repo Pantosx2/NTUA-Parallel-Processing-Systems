@@ -1,0 +1,17 @@
+size: 2048, procs: 1
+Jacobi X 2048 Y 2048 Px 1 Py 1 Iter 256 ComputationTime 1081.332043 TotalTime 8.415117 midpoint 0.000000
+size: 2048, procs: 2
+Jacobi X 2048 Y 2048 Px 2 Py 1 Iter 256 ComputationTime 555.265254 TotalTime 4.319154 midpoint 0.000000
+size: 2048, procs: 4
+Jacobi X 2048 Y 2048 Px 2 Py 2 Iter 256 ComputationTime 331.849335 TotalTime 2.439671 midpoint 0.000000
+size: 2048, procs: 8
+Jacobi X 2048 Y 2048 Px 4 Py 2 Iter 256 ComputationTime 216.348103 TotalTime 1.466787 midpoint 0.000000
+size: 2048, procs: 16
+Jacobi X 2048 Y 2048 Px 4 Py 4 Iter 256 ComputationTime 176.679981 TotalTime 1.141529 midpoint 0.000000
+size: 2048, procs: 32
+Jacobi X 2048 Y 2048 Px 8 Py 4 Iter 256 ComputationTime 123.820056 TotalTime 0.716101 midpoint 0.000000
+size: 2048, procs: 64
+Jacobi X 2048 Y 2048 Px 8 Py 8 Iter 256 ComputationTime 91.299970 TotalTime 0.455117 midpoint 0.000000
+size: 4096, procs: 1
+Jacobi X 4096 Y 4096 Px 1 Py 1 Iter 256 ComputationTime 4318.195410 TotalTime 33.601133 midpoint 0.000000
+size: 4096, procs: 2

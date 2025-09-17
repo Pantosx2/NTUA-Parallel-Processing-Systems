@@ -1,0 +1,27 @@
+list size: 1024
+MT_CONF empty: setting default mt options: 0
+MT_CONF=0
+Nthreads: 1  Runtime(sec): 10  Workload: 100/0/0  Throughput(Kops/sec): 1521.21
+MT_CONF empty: setting default mt options: 0
+MT_CONF=0
+Nthreads: 1  Runtime(sec): 10  Workload: 80/10/10  Throughput(Kops/sec): 1995.64
+MT_CONF empty: setting default mt options: 0
+MT_CONF=0
+Nthreads: 1  Runtime(sec): 10  Workload: 20/40/40  Throughput(Kops/sec): 1570.25
+MT_CONF empty: setting default mt options: 0
+MT_CONF=0
+Nthreads: 1  Runtime(sec): 10  Workload: 0/50/50  Throughput(Kops/sec): 1425.56
+list size: 8192
+MT_CONF empty: setting default mt options: 0
+MT_CONF=0
+Nthreads: 1  Runtime(sec): 10  Workload: 100/0/0  Throughput(Kops/sec): 144.66
+MT_CONF empty: setting default mt options: 0
+MT_CONF=0
+Nthreads: 1  Runtime(sec): 10  Workload: 80/10/10  Throughput(Kops/sec): 70.05
+MT_CONF empty: setting default mt options: 0
+MT_CONF=0
+Nthreads: 1  Runtime(sec): 10  Workload: 20/40/40  Throughput(Kops/sec): 82.40
+MT_CONF empty: setting default mt options: 0
+MT_CONF=0
+Nthreads: 1  Runtime(sec): 10  Workload: 0/50/50  Throughput(Kops/sec): 88.22
+all done

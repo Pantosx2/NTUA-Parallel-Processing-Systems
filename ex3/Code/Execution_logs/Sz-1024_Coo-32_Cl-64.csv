@@ -1,0 +1,12 @@
+Implementation,blockSize,av_loop_t,min_loop_t,max_loop_t
+Sequential,-1,6.622691,6.605480,6.644887
+Implementation,blockSize,av_loop_t,min_loop_t,max_loop_t
+Sequential,-1,7.490746,7.454221,7.540701
+Implementation,blockSize,av_loop_t,min_loop_t,max_loop_t
+Sequential,-1,6.645968,6.581953,6.695636
+Implementation,blockSize,av_loop_t,min_loop_t,max_loop_t
+Sequential,-1,6.699075,6.673178,6.715454
+Implementation,blockSize,av_loop_t,min_loop_t,max_loop_t
+Sequential,-1,6.691893,6.650458,6.706506
+Implementation,blockSize,av_loop_t,min_loop_t,max_loop_t
+Sequential,-1,6.703265,6.679746,6.741085

@@ -1,0 +1,15 @@
+GameOfLife: Size 64 Steps 1000 Time 0.023104
+GameOfLife: Size 1024 Steps 1000 Time 10.980627
+GameOfLife: Size 4096 Steps 1000 Time 176.172176
+GameOfLife: Size 64 Steps 1000 Time 0.014021
+GameOfLife: Size 1024 Steps 1000 Time 5.462278
+GameOfLife: Size 4096 Steps 1000 Time 88.369280
+GameOfLife: Size 64 Steps 1000 Time 0.010843
+GameOfLife: Size 1024 Steps 1000 Time 2.723679
+GameOfLife: Size 4096 Steps 1000 Time 44.507931
+GameOfLife: Size 64 Steps 1000 Time 0.010185
+GameOfLife: Size 1024 Steps 1000 Time 1.826998
+GameOfLife: Size 4096 Steps 1000 Time 32.331866
+GameOfLife: Size 64 Steps 1000 Time 0.010462
+GameOfLife: Size 1024 Steps 1000 Time 1.376517
+GameOfLife: Size 4096 Steps 1000 Time 29.676247

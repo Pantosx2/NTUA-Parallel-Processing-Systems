@@ -1,0 +1,15 @@
+/var/spool/torque/mom_priv/jobs/568851.localhost.SC: line 21: 13751 Killed                  ./game_gif 1024 1000
+Killed
+/var/spool/torque/mom_priv/jobs/568851.localhost.SC: line 21: 13773 Killed                  ./game_gif 4096 1000
+Killed
+Killed
+convert: unable to extent pixel cache `No space left on device' @ fatal/cache.c/CacheSignalHandler/3364.
+/var/spool/torque/mom_priv/jobs/568851.localhost.SC: line 21: 14309 Killed                  ./game_gif 1024 1000
+Killed
+convert: unable to extent pixel cache `No space left on device' @ fatal/cache.c/CacheSignalHandler/3364.
+/var/spool/torque/mom_priv/jobs/568851.localhost.SC: line 21: 14373 Killed                  ./game_gif 1024 1000
+Killed
+convert: unable to extent pixel cache `No space left on device' @ fatal/cache.c/CacheSignalHandler/3364.
+/var/spool/torque/mom_priv/jobs/568851.localhost.SC: line 21: 14441 Killed                  ./game_gif 1024 1000
+Killed
+convert: unable to extent pixel cache `No space left on device' @ fatal/cache.c/CacheSignalHandler/3364.

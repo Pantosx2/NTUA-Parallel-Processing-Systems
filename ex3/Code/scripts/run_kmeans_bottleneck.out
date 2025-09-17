@@ -1,0 +1,754 @@
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64
+
+
+|-------------Sequential Kmeans-------------|
+
+t_alloc: 178.350925 ms
+
+nloops = 10  : total = 153615.388870 ms
+	-> t_loop_avg = 15361.538887 ms
+	-> t_loop_min = 15221.002817 ms
+	-> t_loop_max = 15398.133039 ms
+
+|-------------------------------------------|
+
+Final cluster centers:
+clusters[0] =   0.61   8.12 
+clusters[1] =   0.56   2.05 
+clusters[2] =   0.56   4.58 
+clusters[3] =   0.63   6.89 
+clusters[4] =   0.77   9.43 
+clusters[5] =   0.66   0.69 
+clusters[6] =   0.75   3.34 
+clusters[7] =   0.85   5.76 
+clusters[8] =   1.72   2.01 
+clusters[9] =   1.82   4.56 
+clusters[10] =   1.93   7.14 
+clusters[11] =   1.78   8.52 
+clusters[12] =   1.96   0.67 
+clusters[13] =   2.19   3.30 
+clusters[14] =   2.37   5.85 
+clusters[15] =   2.47   9.48 
+clusters[16] =   2.96   2.01 
+clusters[17] =   3.13   4.69 
+clusters[18] =   3.34   6.94 
+clusters[19] =   3.00   8.20 
+clusters[20] =   3.25   0.67 
+clusters[21] =   3.52   3.34 
+clusters[22] =   3.86   9.38 
+clusters[23] =   4.21   1.96 
+clusters[24] =   4.40   4.59 
+clusters[25] =   3.95   5.88 
+clusters[26] =   4.25   8.14 
+clusters[27] =   4.53   0.65 
+clusters[28] =   4.84   3.30 
+clusters[29] =   4.82   7.04 
+clusters[30] =   5.11   9.41 
+clusters[31] =   5.45   2.08 
+clusters[32] =   5.68   4.54 
+clusters[33] =   5.25   5.81 
+clusters[34] =   5.51   8.26 
+clusters[35] =   5.79   0.71 
+clusters[36] =   6.10   7.04 
+clusters[37] =   6.33   9.42 
+clusters[38] =   6.67   2.03 
+clusters[39] =   6.20   3.37 
+clusters[40] =   6.44   5.78 
+clusters[41] =   6.75   8.25 
+clusters[42] =   7.05   0.67 
+clusters[43] =   7.02   4.61 
+clusters[44] =   7.29   7.10 
+clusters[45] =   7.47   9.40 
+clusters[46] =   7.94   1.94 
+clusters[47] =   7.40   3.31 
+clusters[48] =   7.58   5.89 
+clusters[49] =   8.00   8.25 
+clusters[50] =   8.24   4.55 
+clusters[51] =   8.44   7.10 
+clusters[52] =   8.55   9.38 
+clusters[53] =   8.30   0.67 
+clusters[54] =   8.50   3.20 
+clusters[55] =   8.61   5.83 
+clusters[56] =   9.33   8.21 
+clusters[57] =   9.32   2.03 
+clusters[58] =   9.41   4.63 
+clusters[59] =   9.50   7.04 
+clusters[60] =   9.54   9.39 
+clusters[61] =   9.45   0.69 
+clusters[62] =   9.51   3.39 
+clusters[63] =   9.56   5.84 
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 32
+
+
+|-------------Naive GPU Kmeans--------------|
+
+a t_alloc: 182.173014 ms
+
+t_alloc_gpu: 810.203075 ms
+
+t_get_gpu: 321.872950 ms
+
+nloops = 10  : total = 8238.343000 ms
+	-> t_loop_avg = 823.834300 ms
+	-> t_loop_min = 671.352148 ms
+	-> t_loop_max = 1170.554876 ms
+	-> t_cpu_avg = 389.215803 ms
+	-> t_gpu_avg = 329.852009 ms
+	-> t_transfers_avg = 104.757905 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 48
+
+
+|-------------Naive GPU Kmeans--------------|
+
+a t_alloc: 180.096865 ms
+
+t_alloc_gpu: 764.018059 ms
+
+t_get_gpu: 300.601959 ms
+
+nloops = 10  : total = 9081.336975 ms
+	-> t_loop_avg = 908.133698 ms
+	-> t_loop_min = 703.772783 ms
+	-> t_loop_max = 1237.022161 ms
+	-> t_cpu_avg = 407.889009 ms
+	-> t_gpu_avg = 393.504024 ms
+	-> t_transfers_avg = 106.731868 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 64
+
+
+|-------------Naive GPU Kmeans--------------|
+
+a t_alloc: 179.811954 ms
+
+t_alloc_gpu: 766.674042 ms
+
+t_get_gpu: 299.614191 ms
+
+nloops = 10  : total = 7775.064945 ms
+	-> t_loop_avg = 777.506495 ms
+	-> t_loop_min = 664.072990 ms
+	-> t_loop_max = 930.771112 ms
+	-> t_cpu_avg = 377.962375 ms
+	-> t_gpu_avg = 293.405509 ms
+	-> t_transfers_avg = 106.128812 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 128
+
+
+|-------------Naive GPU Kmeans--------------|
+
+a t_alloc: 180.459023 ms
+
+t_alloc_gpu: 756.462812 ms
+
+t_get_gpu: 300.653934 ms
+
+nloops = 10  : total = 7780.210972 ms
+	-> t_loop_avg = 778.021097 ms
+	-> t_loop_min = 641.833782 ms
+	-> t_loop_max = 945.047855 ms
+	-> t_cpu_avg = 379.626465 ms
+	-> t_gpu_avg = 293.305588 ms
+	-> t_transfers_avg = 105.080128 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 256
+
+
+|-------------Naive GPU Kmeans--------------|
+
+a t_alloc: 181.275845 ms
+
+t_alloc_gpu: 755.442858 ms
+
+t_get_gpu: 304.040909 ms
+
+nloops = 10  : total = 7823.451996 ms
+	-> t_loop_avg = 782.345200 ms
+	-> t_loop_min = 610.067129 ms
+	-> t_loop_max = 963.820934 ms
+	-> t_cpu_avg = 382.432318 ms
+	-> t_gpu_avg = 294.993138 ms
+	-> t_transfers_avg = 104.911232 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 512
+
+
+|-------------Naive GPU Kmeans--------------|
+
+a t_alloc: 180.138111 ms
+
+t_alloc_gpu: 798.943996 ms
+
+t_get_gpu: 304.385900 ms
+
+nloops = 10  : total = 7825.334072 ms
+	-> t_loop_avg = 782.533407 ms
+	-> t_loop_min = 611.133814 ms
+	-> t_loop_max = 984.822035 ms
+	-> t_cpu_avg = 383.000278 ms
+	-> t_gpu_avg = 297.097898 ms
+	-> t_transfers_avg = 102.426004 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 1024
+
+
+|-------------Naive GPU Kmeans--------------|
+
+a t_alloc: 180.020094 ms
+
+t_alloc_gpu: 781.753063 ms
+
+t_get_gpu: 304.123878 ms
+
+nloops = 10  : total = 8059.056044 ms
+	-> t_loop_avg = 805.905604 ms
+	-> t_loop_min = 617.210865 ms
+	-> t_loop_max = 1126.647949 ms
+	-> t_cpu_avg = 386.324811 ms
+	-> t_gpu_avg = 307.945228 ms
+	-> t_transfers_avg = 111.627197 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 32
+
+
+|-----------Transpose GPU Kmeans------------|
+
+t_alloc: 988.829136 ms
+
+t_alloc_gpu: 1062.526941 ms
+
+t_get_gpu: 316.035032 ms
+
+nloops = 10  : total = 5908.245087 ms
+	-> t_loop_avg = 590.824509 ms
+	-> t_loop_min = 569.329023 ms
+	-> t_loop_max = 768.941879 ms
+	-> t_cpu_avg = 197.865295 ms
+	-> t_gpu_avg = 322.110367 ms
+	-> t_transfers_avg = 70.843482 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 48
+
+
+|-----------Transpose GPU Kmeans------------|
+
+t_alloc: 993.566990 ms
+
+t_alloc_gpu: 1108.532906 ms
+
+t_get_gpu: 311.169147 ms
+
+nloops = 10  : total = 6784.577131 ms
+	-> t_loop_avg = 678.457713 ms
+	-> t_loop_min = 646.725893 ms
+	-> t_loop_max = 844.125032 ms
+	-> t_cpu_avg = 199.857473 ms
+	-> t_gpu_avg = 398.816419 ms
+	-> t_transfers_avg = 79.778004 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 64
+
+
+|-----------Transpose GPU Kmeans------------|
+
+t_alloc: 1002.554178 ms
+
+t_alloc_gpu: 1106.959820 ms
+
+t_get_gpu: 304.610968 ms
+
+nloops = 10  : total = 6082.672119 ms
+	-> t_loop_avg = 608.267212 ms
+	-> t_loop_min = 547.605038 ms
+	-> t_loop_max = 752.745152 ms
+	-> t_cpu_avg = 227.163506 ms
+	-> t_gpu_avg = 298.603201 ms
+	-> t_transfers_avg = 82.493949 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 128
+
+
+|-----------Transpose GPU Kmeans------------|
+
+t_alloc: 984.511137 ms
+
+t_alloc_gpu: 1092.989922 ms
+
+t_get_gpu: 301.289082 ms
+
+nloops = 10  : total = 5672.734976 ms
+	-> t_loop_avg = 567.273498 ms
+	-> t_loop_min = 545.119047 ms
+	-> t_loop_max = 740.993977 ms
+	-> t_cpu_avg = 197.701550 ms
+	-> t_gpu_avg = 298.756909 ms
+	-> t_transfers_avg = 70.808649 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 256
+
+
+|-----------Transpose GPU Kmeans------------|
+
+t_alloc: 996.845961 ms
+
+t_alloc_gpu: 1101.437092 ms
+
+t_get_gpu: 305.253029 ms
+
+nloops = 10  : total = 6344.527960 ms
+	-> t_loop_avg = 634.452796 ms
+	-> t_loop_min = 550.806046 ms
+	-> t_loop_max = 847.059965 ms
+	-> t_cpu_avg = 244.428253 ms
+	-> t_gpu_avg = 308.141494 ms
+	-> t_transfers_avg = 81.875134 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 512
+
+
+|-----------Transpose GPU Kmeans------------|
+
+t_alloc: 983.117104 ms
+
+t_alloc_gpu: 1090.652943 ms
+
+t_get_gpu: 300.639868 ms
+
+nloops = 10  : total = 5738.784075 ms
+	-> t_loop_avg = 573.878407 ms
+	-> t_loop_min = 553.105116 ms
+	-> t_loop_max = 747.615099 ms
+	-> t_cpu_avg = 196.208668 ms
+	-> t_gpu_avg = 307.238460 ms
+	-> t_transfers_avg = 70.424819 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 1024
+
+
+|-----------Transpose GPU Kmeans------------|
+
+t_alloc: 998.334169 ms
+
+t_alloc_gpu: 1082.118034 ms
+
+t_get_gpu: 304.922104 ms
+
+nloops = 10  : total = 6094.309092 ms
+	-> t_loop_avg = 609.430909 ms
+	-> t_loop_min = 587.902069 ms
+	-> t_loop_max = 788.890123 ms
+	-> t_cpu_avg = 197.505283 ms
+	-> t_gpu_avg = 340.497160 ms
+	-> t_transfers_avg = 71.422267 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 32
+
+
+|-----------Shared GPU Kmeans------------|
+
+t_alloc: 983.953953 ms
+
+t_alloc_gpu: 1025.436878 ms
+
+t_get_gpu: 298.880100 ms
+
+nloops = 10  : total = 6001.186848 ms
+	-> t_loop_avg = 600.118685 ms
+	-> t_loop_min = 578.212023 ms
+	-> t_loop_max = 774.657965 ms
+	-> t_cpu_avg = 196.913552 ms
+	-> t_gpu_avg = 332.600594 ms
+	-> t_transfers_avg = 70.598340 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 48
+
+
+|-----------Shared GPU Kmeans------------|
+
+t_alloc: 993.278027 ms
+
+t_alloc_gpu: 1111.552000 ms
+
+t_get_gpu: 299.931049 ms
+
+nloops = 10  : total = 7392.243147 ms
+	-> t_loop_avg = 739.224315 ms
+	-> t_loop_min = 667.567968 ms
+	-> t_loop_max = 868.642092 ms
+	-> t_cpu_avg = 237.707686 ms
+	-> t_gpu_avg = 420.251369 ms
+	-> t_transfers_avg = 81.258750 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 64
+
+
+|-----------Shared GPU Kmeans------------|
+
+t_alloc: 999.045849 ms
+
+t_alloc_gpu: 1103.993177 ms
+
+t_get_gpu: 303.085089 ms
+
+nloops = 10  : total = 6352.654934 ms
+	-> t_loop_avg = 635.265493 ms
+	-> t_loop_min = 563.896179 ms
+	-> t_loop_max = 797.699928 ms
+	-> t_cpu_avg = 235.514498 ms
+	-> t_gpu_avg = 319.475055 ms
+	-> t_transfers_avg = 80.269647 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 128
+
+
+|-----------Shared GPU Kmeans------------|
+
+t_alloc: 987.976074 ms
+
+t_alloc_gpu: 1021.167994 ms
+
+t_get_gpu: 302.170992 ms
+
+nloops = 10  : total = 5861.570120 ms
+	-> t_loop_avg = 586.157012 ms
+	-> t_loop_min = 564.943075 ms
+	-> t_loop_max = 760.869980 ms
+	-> t_cpu_avg = 200.120544 ms
+	-> t_gpu_avg = 315.398693 ms
+	-> t_transfers_avg = 70.631170 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 256
+
+
+|-----------Shared GPU Kmeans------------|
+
+t_alloc: 1003.255129 ms
+
+t_alloc_gpu: 1094.831944 ms
+
+t_get_gpu: 302.032948 ms
+
+nloops = 10  : total = 6388.040066 ms
+	-> t_loop_avg = 638.804007 ms
+	-> t_loop_min = 564.649105 ms
+	-> t_loop_max = 847.712040 ms
+	-> t_cpu_avg = 242.835593 ms
+	-> t_gpu_avg = 315.536976 ms
+	-> t_transfers_avg = 80.424476 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 512
+
+
+|-----------Shared GPU Kmeans------------|
+
+t_alloc: 993.595123 ms
+
+t_alloc_gpu: 1029.973984 ms
+
+t_get_gpu: 302.477837 ms
+
+nloops = 10  : total = 5883.616209 ms
+	-> t_loop_avg = 588.361621 ms
+	-> t_loop_min = 567.066908 ms
+	-> t_loop_max = 765.938044 ms
+	-> t_cpu_avg = 197.749877 ms
+	-> t_gpu_avg = 317.622423 ms
+	-> t_transfers_avg = 72.984004 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 1024
+
+
+|-----------Shared GPU Kmeans------------|
+
+t_alloc: 990.746975 ms
+
+t_alloc_gpu: 1090.353966 ms
+
+t_get_gpu: 302.302122 ms
+
+nloops = 10  : total = 6517.776012 ms
+	-> t_loop_avg = 651.777601 ms
+	-> t_loop_min = 567.948818 ms
+	-> t_loop_max = 828.809023 ms
+	-> t_cpu_avg = 242.012429 ms
+	-> t_gpu_avg = 319.898629 ms
+	-> t_transfers_avg = 89.859843 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 32
+
+
+|-----------Full-offload GPU Kmeans------------|
+
+t_alloc: 1001.593828 ms
+
+t_alloc_gpu: 1191.950083 ms
+
+t_get_gpu: 387.735128 ms
+
+nloops = 10  : total = 4607.618093 ms
+	-> t_loop_avg = 460.761809 ms
+	-> t_loop_min = 429.467916 ms
+	-> t_loop_max = 483.355045 ms
+	-> t_cpu_avg = 0.000000 ms
+	-> t_gpu_avg = 435.557079 ms
+	-> t_transfers_avg = 0.015759 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 48
+
+
+|-----------Full-offload GPU Kmeans------------|
+
+t_alloc: 989.823818 ms
+
+t_alloc_gpu: 1083.878994 ms
+
+t_get_gpu: 365.098000 ms
+
+nloops = 10  : total = 5292.111874 ms
+	-> t_loop_avg = 529.211187 ms
+	-> t_loop_min = 503.000021 ms
+	-> t_loop_max = 504.454851 ms
+	-> t_cpu_avg = 0.000000 ms
+	-> t_gpu_avg = 503.966188 ms
+	-> t_transfers_avg = 0.013995 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 64
+
+
+|-----------Full-offload GPU Kmeans------------|
+
+t_alloc: 1004.760981 ms
+
+t_alloc_gpu: 1078.336000 ms
+
+t_get_gpu: 368.175983 ms
+
+nloops = 10  : total = 4021.380186 ms
+	-> t_loop_avg = 402.138019 ms
+	-> t_loop_min = 377.438068 ms
+	-> t_loop_max = 378.165960 ms
+	-> t_cpu_avg = 0.000000 ms
+	-> t_gpu_avg = 377.941298 ms
+	-> t_transfers_avg = 0.013161 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 128
+
+
+|-----------Full-offload GPU Kmeans------------|
+
+t_alloc: 992.976904 ms
+
+t_alloc_gpu: 1092.750072 ms
+
+t_get_gpu: 361.524105 ms
+
+nloops = 10  : total = 3770.686150 ms
+	-> t_loop_avg = 377.068615 ms
+	-> t_loop_min = 353.056908 ms
+	-> t_loop_max = 353.363037 ms
+	-> t_cpu_avg = 0.000000 ms
+	-> t_gpu_avg = 353.230906 ms
+	-> t_transfers_avg = 0.013494 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 256
+
+
+|-----------Full-offload GPU Kmeans------------|
+
+t_alloc: 1001.128912 ms
+
+t_alloc_gpu: 1092.803001 ms
+
+t_get_gpu: 366.831064 ms
+
+nloops = 10  : total = 3732.503891 ms
+	-> t_loop_avg = 373.250389 ms
+	-> t_loop_min = 347.364187 ms
+	-> t_loop_max = 347.763062 ms
+	-> t_cpu_avg = 0.000000 ms
+	-> t_gpu_avg = 347.515583 ms
+	-> t_transfers_avg = 0.013900 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 512
+
+
+|-----------Full-offload GPU Kmeans------------|
+
+t_alloc: 993.661880 ms
+
+t_alloc_gpu: 1087.414980 ms
+
+t_get_gpu: 365.056992 ms
+
+nloops = 10  : total = 3780.461073 ms
+	-> t_loop_avg = 378.046107 ms
+	-> t_loop_min = 353.565931 ms
+	-> t_loop_max = 354.972124 ms
+	-> t_cpu_avg = 0.000000 ms
+	-> t_gpu_avg = 354.100966 ms
+	-> t_transfers_avg = 0.012875 ms
+
+|-------------------------------------------|
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 1024.00 MB    numObjs = 67108864    numCoords = 2    numClusters = 64, block_size = 1024
+
+
+|-----------Full-offload GPU Kmeans------------|
+
+t_alloc: 990.294933 ms
+
+t_alloc_gpu: 1094.506025 ms
+
+t_get_gpu: 360.575914 ms
+
+nloops = 10  : total = 4015.129089 ms
+	-> t_loop_avg = 401.512909 ms
+	-> t_loop_min = 371.820927 ms
+	-> t_loop_max = 420.843124 ms
+	-> t_cpu_avg = 0.000000 ms
+	-> t_gpu_avg = 377.583170 ms
+	-> t_transfers_avg = 0.015688 ms
+
+|-------------------------------------------|
+

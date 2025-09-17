@@ -1,0 +1,135 @@
+[clone1:06029] *** Process received signal ***
+[clone5:07655] *** Process received signal ***
+[clone5:07655] Signal: Segmentation fault (11)
+[clone5:07655] Signal code: Address not mapped (1)
+[clone5:07655] Failing at address: 0x3d8f538
+[clone10:08281] *** Process received signal ***
+[clone3:27814] *** Process received signal ***
+[clone5:07654] *** Process received signal ***
+[clone7:22289] *** Process received signal ***
+[clone8:27205] *** Process received signal ***
+[clone9:10119] *** Process received signal ***
+[clone10:08282] *** Process received signal ***
+[clone10:08282] Signal: Segmentation fault (11)
+[clone10:08282] Signal code: Address not mapped (1)
+[clone10:08282] Failing at address: 0x3d8f538
+[clone3:27815] *** Process received signal ***
+[clone3:27815] Signal: Segmentation fault (11)
+[clone3:27815] Signal code: Address not mapped (1)
+[clone3:27815] Failing at address: 0x3d8f538
+[clone5:07654] Signal: Segmentation fault (11)
+[clone5:07654] Signal code: Address not mapped (1)
+[clone5:07654] Failing at address: 0x3d8f538
+[clone7:22290] *** Process received signal ***
+[clone7:22290] Signal: Segmentation fault (11)
+[clone7:22290] Signal code: Address not mapped (1)
+[clone7:22290] Failing at address: 0x3d8f538
+[clone8:27206] *** Process received signal ***
+[clone8:27206] Signal: Segmentation fault (11)
+[clone8:27206] Signal code: Address not mapped (1)
+[clone8:27206] Failing at address: 0x3d8f538
+[clone9:10120] *** Process received signal ***
+[clone9:10120] Signal: Segmentation fault (11)
+[clone9:10120] Signal code: Address not mapped (1)
+[clone9:10120] Failing at address: 0x3d8f538
+[clone10:08281] Signal: Segmentation fault (11)
+[clone10:08281] Signal code: Address not mapped (1)
+[clone10:08281] Failing at address: 0x3d8f538
+[clone3:27814] Signal: Segmentation fault (11)
+[clone3:27814] Signal code: Address not mapped (1)
+[clone3:27814] Failing at address: 0x3d8f538
+[clone7:22289] Signal: Segmentation fault (11)
+[clone7:22289] Signal code: Address not mapped (1)
+[clone7:22289] Failing at address: 0x3d8f538
+[clone8:27205] Signal: Segmentation fault (11)
+[clone8:27205] Signal code: Address not mapped (1)
+[clone8:27205] Failing at address: 0x3d8f538
+[clone9:10119] Signal: Segmentation fault (11)
+[clone9:10119] Signal code: Address not mapped (1)
+[clone9:10119] Failing at address: 0x3d8f538
+[clone1:06029] Signal: Segmentation fault (11)
+[clone1:06029] Signal code: Address not mapped (1)
+[clone1:06029] Failing at address: 0x3d8f538
+[clone9:10120] [ 0] /lib/x86_64-linux-gnu/libpthread.so.0(+0xf890)[0x7f022af52890]
+[clone9:10120] [ 1] ./jacobi[0x401248]
+[clone9:10120] [ 2] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xf5)[0x7f022abb9b45]
+[clone9:10120] [ 3] ./jacobi[0x401fec]
+[clone9:10120] *** End of error message ***
+[clone8:27206] [ 0] [clone3:27815] /lib/x86_64-linux-gnu/libpthread.so.0(+0xf890)[0x7f2673327890]
+[clone8:27206] [ 1] ./jacobi[0x401248]
+[clone8:27206] [ 2] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xf5)[0x7f2672f8eb45]
+[clone8:27206] [ 3] ./jacobi[0x401fec]
+[clone8:27206] *** End of error message ***
+[clone3:27814] [ 0] /lib/x86_64-linux-gnu/libpthread.so.0(+0xf890)[0x7f5b07f77890]
+[clone3:27814] [ 1] ./jacobi[0x401248]
+[clone3:27814] [ 2] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xf5)[0x7f5b07bdeb45]
+[clone3:27814] [ 3] ./jacobi[0x401fec]
+[clone3:27814] *** End of error message ***
+[clone8:27205] [ 0] [ 0] [clone2:23741] *** Process received signal ***
+[clone2:23741] Signal: Segmentation fault (11)
+[clone2:23741] Signal code: Address not mapped (1)
+[clone2:23741] Failing at address: 0x3d8f538
+[clone2:23740] *** Process received signal ***
+[clone2:23740] Signal: Segmentation fault (11)
+[clone2:23740] Signal code: Address not mapped (1)
+[clone2:23740] Failing at address: 0x3d8f538
+[clone1:06029] [ 0] /lib/x86_64-linux-gnu/libpthread.so.0(+0xf890)[0x7f30809b3890]
+[clone1:06029] [clone2:23740] [ 1] ./jacobi[0x401248]
+[clone1:06029] [ 2] [clone2:23741] [ 0] /lib/x86_64-linux-gnu/libpthread.so.0(+0xf890)[0x7fe6fd9f9890]
+[clone2:23741] [ 1] ./jacobi[0x401248]
+[clone2:23741] [ 2] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xf5)[0x7f308061ab45]
+[clone1:06029] [ 3] ./jacobi[0x401fec]
+[clone1:06029] *** End of error message ***
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xf5)[0x7fe6fd660b45]
+[clone2:23741] [ 3] ./jacobi[0x401fec]
+[clone2:23741] *** End of error message ***
+[ 0] /lib/x86_64-linux-gnu/libpthread.so.0(+0xf890)[0x7fd9111a7890]
+[clone2:23740] [ 1] ./jacobi[0x401248]
+[clone2:23740] [ 2] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xf5)[0x7fd910e0eb45]
+[clone7:22290] [ 0] /lib/x86_64-linux-gnu/libpthread.so.0(+0xf890)[0x7f8ddfe46890]
+[clone7:22290] [ 1] ./jacobi[0x401248]
+[clone7:22290] [ 2] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xf5)[0x7f8ddfaadb45]
+[clone7:22290] [ 3] ./jacobi[0x401fec]
+[clone7:22290] *** End of error message ***
+/lib/x86_64-linux-gnu/libpthread.so.0(+0xf890)[0x7f06a93a1890]
+[clone3:27815] [ 1] ./jacobi[0x401248]
+[clone3:27815] [ 2] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xf5)[0x7f06a9008b45]
+[clone3:27815] [ 3] ./jacobi[0x401fec]
+[clone3:27815] *** End of error message ***
+[clone5:07655] [ 0] [clone7:22289] /lib/x86_64-linux-gnu/libpthread.so.0(+0xf890)[0x7f633fcab890]
+[clone9:10119] [clone10:08281] [ 0] [clone5:07654] [ 0] [clone8:27205] [ 0] /lib/x86_64-linux-gnu/libpthread.so.0(+0xf890)[0x7fcee9faf890]
+[clone10:08281] [ 1] ./jacobi[0x401248]
+[clone10:08281] [ 2] [clone2:23740] [ 3] /lib/x86_64-linux-gnu/libpthread.so.0(+0xf890)[0x7f0d538f5890]
+[clone5:07655] [ 1] ./jacobi[0x401248]
+[clone5:07655] [ 2] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xf5)[0x7f0d5355cb45]
+[clone5:07655] [ 3] ./jacobi[0x401fec]
+[clone5:07655] *** End of error message ***
+/lib/x86_64-linux-gnu/libpthread.so.0(+0xf890)[0x7ff83964f890]
+[ 1] /lib/x86_64-linux-gnu/libpthread.so.0(+0xf890)[0x7f5c14630890]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xf5)[0x7fcee9c16b45]
+[clone10:08281] [ 3] ./jacobi[0x401fec]
+[clone10:08281] *** End of error message ***
+[ 0] [clone7:22289] ./jacobi[0x401248]
+[clone9:10119] [clone10:08282] ./jacobi[0x401fec]
+[clone2:23740] *** End of error message ***
+/lib/x86_64-linux-gnu/libpthread.so.0(+0xf890)[0x7fea6be04890]
+[ 1] [clone8:27205] [ 1] [ 0] [clone5:07654] ./jacobi[0x401248]
+[ 2] ./jacobi[0x401248]
+/lib/x86_64-linux-gnu/libpthread.so.0(+0xf890)[0x7f9143d11890]
+[clone10:08282] [ 1] [clone7:22289] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xf5)[0x7f633f912b45]
+[clone9:10119] ./jacobi[0x401248]
+[ 2] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xf5)[0x7ff8392b6b45]
+[clone7:22289] [ 3] ./jacobi[0x401fec]
+[clone7:22289] *** End of error message ***
+[clone8:27205] [ 2] [ 1] [clone5:07654] [ 3] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xf5)[0x7f5c14297b45]
+./jacobi[0x401248]
+[ 2] ./jacobi[0x401fec]
+[clone9:10119] [clone10:08282] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xf5)[0x7fea6ba6bb45]
+[clone8:27205] *** End of error message ***
+[ 3] [ 2] [clone5:07654] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xf5)[0x7f9143978b45]
+./jacobi[0x401fec]
+[clone10:08282] [clone9:10119] *** End of error message ***
+[ 3] ./jacobi[0x401fec]
+[ 3] [clone5:07654] *** End of error message ***
+./jacobi[0x401fec]
+[clone10:08282] *** End of error message ***

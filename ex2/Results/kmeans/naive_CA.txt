@@ -1,0 +1,62 @@
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 256.00 MB    numObjs = 2097152    numCoords = 16    numClusters = 32
+
+OpenMP Kmeans - Naive   (number of threads: 1)
+        completed loop 10
+        nloops =  10   (total = 18.0706s)  (per loop =  1.8071s)
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 256.00 MB    numObjs = 2097152    numCoords = 16    numClusters = 32
+
+OpenMP Kmeans - Naive   (number of threads: 2)
+        completed loop 10
+        nloops =  10   (total = 10.2764s)  (per loop =  1.0276s)
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 256.00 MB    numObjs = 2097152    numCoords = 16    numClusters = 32
+
+OpenMP Kmeans - Naive   (number of threads: 4)
+        completed loop 10
+        nloops =  10   (total =  5.9742s)  (per loop =  0.5974s)
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 256.00 MB    numObjs = 2097152    numCoords = 16    numClusters = 32
+
+OpenMP Kmeans - Naive   (number of threads: 8)
+        completed loop 10
+        nloops =  10   (total =  5.9917s)  (per loop =  0.5992s)
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 256.00 MB    numObjs = 2097152    numCoords = 16    numClusters = 32
+
+OpenMP Kmeans - Naive   (number of threads: 16)
+        completed loop 10
+        nloops =  10   (total =  7.6039s)  (per loop =  0.7604s)
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 256.00 MB    numObjs = 2097152    numCoords = 16    numClusters = 32
+
+OpenMP Kmeans - Naive   (number of threads: 32)
+        completed loop 10
+        nloops =  10   (total =  9.7368s)  (per loop =  0.9737s)
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 256.00 MB    numObjs = 2097152    numCoords = 16    numClusters = 32
+
+OpenMP Kmeans - Naive   (number of threads: 64)
+        completed loop 10
+        nloops =  10   (total =  7.5636s)  (per loop =  0.7564s)

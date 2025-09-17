@@ -1,0 +1,4 @@
+Implementation,blockSize,av_loop_t,min_loop_t,max_loop_t
+Sequential,-1,15.308658,15.246504,15.344071
+Implementation,blockSize,av_loop_t,min_loop_t,max_loop_t
+Sequential,-1,15.361539,15.221003,15.398133

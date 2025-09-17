@@ -1,0 +1,8 @@
+KEEP_STATE:
+
+OBJECT_DIR = ObjectDir
+HELPER_DIR = helper_functions
+
+CPP      = g++
+NVCC     = /usr/local/cuda-12.1/bin/nvcc  # Or your CUDA path
+

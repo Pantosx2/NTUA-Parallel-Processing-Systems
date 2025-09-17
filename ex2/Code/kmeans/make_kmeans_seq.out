@@ -1,0 +1,1 @@
+gcc -Wall -Wextra -Wno-unused -O3 main.o file_io.o util.o seq_kmeans.o -o kmeans_seq 

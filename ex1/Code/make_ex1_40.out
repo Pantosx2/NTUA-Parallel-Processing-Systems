@@ -1,0 +1,2 @@
+gcc -O3 -fopenmp -o game Game_Of_Life.c
+gcc -O3 -fopenmp -DOUTPUT -o game_gif Game_Of_Life.c

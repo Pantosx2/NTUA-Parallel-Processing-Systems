@@ -1,0 +1,1 @@
+gcc -Wall -Wextra -pthread -O3 main.c lib/aff.c ll/ll_lazy.c -o x.lazy

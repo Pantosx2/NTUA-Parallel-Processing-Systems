@@ -1,0 +1,2 @@
+gcc util.o fw_tl.c -o fw_tl -Wall -O3 -Wno-unused-variable -fopenmp
+Makefile:17: recipe for target 'fw_tl' failed

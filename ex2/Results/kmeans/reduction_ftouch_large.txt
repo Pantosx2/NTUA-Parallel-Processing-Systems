@@ -1,0 +1,61 @@
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 256.00 MB    numObjs = 2097152    numCoords = 16    numClusters = 32
+
+OpenMP Kmeans - Reduction       (number of threads: 1)
+        completed loop 10
+        nloops =  10   (total = 14.7892s)  (per loop =  1.4789s)
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 256.00 MB    numObjs = 2097152    numCoords = 16    numClusters = 32
+
+OpenMP Kmeans - Reduction       (number of threads: 2)
+        completed loop 10
+        nloops =  10   (total =  7.4448s)  (per loop =  0.7445s)
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 256.00 MB    numObjs = 2097152    numCoords = 16    numClusters = 32
+
+OpenMP Kmeans - Reduction       (number of threads: 4)
+        completed loop 10
+        nloops =  10   (total =  3.8741s)  (per loop =  0.3874s)
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 256.00 MB    numObjs = 2097152    numCoords = 16    numClusters = 32
+
+OpenMP Kmeans - Reduction       (number of threads: 8)
+        completed loop 10
+        nloops =  10   (total =  2.0904s)  (per loop =  0.2090s)
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 256.00 MB    numObjs = 2097152    numCoords = 16    numClusters = 32
+
+OpenMP Kmeans - Reduction       (number of threads: 16)
+        completed loop 10
+        nloops =  10   (total =  1.0921s)  (per loop =  0.1092s)
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 256.00 MB    numObjs = 2097152    numCoords = 16    numClusters = 32
+
+OpenMP Kmeans - Reduction       (number of threads: 32)
+        completed loop 10
+        nloops =  10   (total =  0.5531s)  (per loop =  0.0553s)
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+dataset_size = 256.00 MB    numObjs = 2097152    numCoords = 16    numClusters = 32
+
+OpenMP Kmeans - Reduction       (number of threads: 64)
+        completed loop 10
+        nloops =  10   (total =  0.7628s)  (per loop =  0.0763s)
